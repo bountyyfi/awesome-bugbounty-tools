@@ -514,6 +514,7 @@
 - [cariddi](https://github.com/edoardottt/cariddi) - Take a list of domains, crawl urls and scan for endpoints, secrets, api keys, file extensions, tokens and more...
 - [OWASP ZAP](https://github.com/zaproxy/zaproxy) -  World’s most popular free web security tools and is actively maintained by a dedicated international team of volunteers
 - [SSTImap](https://github.com/vladko312/SSTImap) -  SSTImap is a penetration testing software that can check websites for Code Injection and Server-Side Template Injection vulnerabilities and exploit them, giving access to the operating system itself.
+- [Lonkero](https://login.bountyy.fi/) - SaaS for attack surface mapping: asset discovery, exact version fingerprinting, known-exploited vulnerability matching and scanning.
 
 ### Forbidden Bypass
 
